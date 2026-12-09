@@ -136,14 +136,16 @@ LOGIN_REDIRECT_URL = '/'
 LOGOUT_REDIRECT_URL = '/login/'
 
 
-STATIC_URL = 'static/'
+# ==========================================
+# STATIC FILES CONFIGURATION
+# ==========================================
 
-# Pastikan Django mencari folder static di seluruh aplikasi
-STATICFILES_DIRS = [
-    BASE_DIR / "static",
-]
+STATIC_URL = '/static/'
 
-# Jalur jika menggunakan app 'main'
+# Static files iha projectu nia root (opcional)
+STATICFILES_DIRS = []
+
+# Fatin atu rai static files depois collectstatic
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 STORAGES = {
